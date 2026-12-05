@@ -1,0 +1,9 @@
+<!-- Added to /var/ossec/etc/ossec.conf on the Wazuh manager -->
+<!-- Receives pfSense firewall logs over syslog (UDP 514) -->
+<remote>
+  <connection>syslog</connection>
+  <port>514</port>
+  <protocol>udp</protocol>
+  <allowed-ips>192.168.30.1</allowed-ips>
+  <local_ip>192.168.30.10</local_ip>
+</remote>

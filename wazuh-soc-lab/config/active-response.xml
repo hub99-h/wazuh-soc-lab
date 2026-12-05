@@ -1,0 +1,8 @@
+<!-- Added to /var/ossec/etc/ossec.conf on the Wazuh manager -->
+<!-- When rule 5712 fires (multiple SSH authentication failures), block the attacker's IP for 180 s -->
+<active-response>
+  <command>firewall-drop</command>
+  <location>local</location>
+  <rules_id>5712</rules_id>
+  <timeout>180</timeout>
+</active-response>

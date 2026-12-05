@@ -1,0 +1,11 @@
+<!-- Custom decoder for pfSense filterlog messages received over syslog -->
+<decoder name="pfsense-custom">
+  <prematch type="pcre2">filterlog \d+ - - </prematch>
+</decoder>
+
+<decoder name="pfsense-custom-fields">
+  <parent>pfsense-custom</parent>
+  <!-- TODO: paste the full regex from /var/ossec/etc/decoders/local_decoder.xml on the Wazuh server -->
+  <regex type="pcre2">PASTE_FULL_REGEX_HERE</regex>
+  <order>id,interface,action,direction,protocol,srcip,dstip</order>
+</decoder>
